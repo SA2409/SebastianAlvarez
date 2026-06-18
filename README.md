@@ -1,22 +1,23 @@
-# Hi, I'm Sebastian Alvarez 👋
+# Hi, I'm Sebastian Alvarez
 
 Computer Engineering Student
 
 ## About Me
+-  Interested in Software Development
+-  Cybersecurity Enthusiast
+-  Linux and Windows
+-  Fundaments networking
 
-- 🌱 Learning Python, Linux and Networking
-- 💻 Interested in Software Development
-- 🛡️ Cybersecurity Enthusiast
-- 📍 Brazil
+## Tech stacks
 
-## Technologies
-
-- Python
-- Git
+- Python advanced
 - SQL
-- Linux
 - HTML
 - CSS
+- Wireshark
+- Nmap
+- Git
+- POSTMAN  
 
 ## Current Goals
 
