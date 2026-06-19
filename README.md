@@ -10,7 +10,7 @@ Computer Engineering Student
 
 ## Tech stacks
 
-- Python advanced
+- Python
 - SQL
 - HTML
 - CSS
